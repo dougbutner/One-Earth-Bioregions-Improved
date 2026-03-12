@@ -4,12 +4,12 @@
 
 # Why this exists?
 
-The data set from One Earth was incomplete, not very useful. 
+The Properties inwithin the json data set from One Earth was not very useful. 
 
 With some small changes + versions, it can be more useful to those who would seek to use it.
 
 
-Citing the original data set: 
+# Citing the original data set: 
 
 One Earth Bioregions Framework, One Earth. {2023} Los Angeles, CA. oneearth.org
 
